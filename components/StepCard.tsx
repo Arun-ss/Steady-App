@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { Info } from "lucide-react";
+import { Check, Info } from "lucide-react";
 import { useId, useState } from "react";
 import ProductIcon from "@/components/ProductIcon";
 import type { Product, RoutineStep } from "@/types/routine";
@@ -44,10 +44,10 @@ export default function StepCard({ step, product, done, onToggle, index }: Props
           transition={{ type: "spring", stiffness: 500, damping: 16 }}
           className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 transition-colors ${
             done ? "border-forest bg-forest" : "border-line bg-white hover:border-leaf"}`}>
-          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="white" strokeWidth={3} strokeLinecap="round" strokeLinejoin="round">
-            <motion.path d="M5 12.5l4.5 4.5L19 7.5" initial={false}
-              animate={{ pathLength: done ? 1 : 0, opacity: done ? 1 : 0 }} transition={{ duration: 0.25 }} />
-          </svg>
+          <motion.span initial={false} animate={{ scale: done ? 1 : 0, opacity: done ? 1 : 0 }}
+            transition={{ type: "spring", stiffness: 500, damping: 20 }} className="text-white">
+            <Check size={20} strokeWidth={3} />
+          </motion.span>
         </motion.button>
       </div>
       <AnimatePresence initial={false}>

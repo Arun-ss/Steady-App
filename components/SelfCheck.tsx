@@ -93,8 +93,8 @@ function Trend({ label, values, weeks }: { label: string; values: number[]; week
         <p className="text-xs text-muted">{text}</p>
       </div>
       <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} role="img" aria-label={`${label} trend`}>
-        <motion.polyline fill="none" stroke="#164232" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round"
-          points={pts.map((p) => p.join(",")).join(" ")} initial={{ pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: 0.6 }} />
+        <polyline fill="none" stroke="#164232" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round"
+          points={pts.map((p) => p.join(",")).join(" ")} />
         {pts.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r={3} fill="#2C7A57" />)}
       </svg>
     </div>

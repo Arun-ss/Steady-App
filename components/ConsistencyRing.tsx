@@ -32,10 +32,10 @@ export default function ConsistencyRing({ stats, day }: { stats: Stats; day: num
               fill="none"
               stroke={COLOR[status]}
               strokeWidth={13}
-              initial={reduce ? false : { pathLength: 0, opacity: 0 }}
-              animate={status === "today" && !reduce ? { pathLength: 1, opacity: [1, 0.35, 1] } : { pathLength: 1, opacity: 1 }}
+              initial={reduce ? false : { opacity: 0 }}
+              animate={status === "today" && !reduce ? { opacity: [1, 0.35, 1] } : { opacity: 1 }}
               transition={status === "today" && !reduce
-                ? { opacity: { repeat: Infinity, duration: 1.8 }, pathLength: { duration: 0.4 } }
+                ? { repeat: Infinity, duration: 1.8 }
                 : { duration: 0.35, delay: reduce ? 0 : i * 0.012 }}
             />
           ))}
