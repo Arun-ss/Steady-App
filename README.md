@@ -11,12 +11,6 @@ npm run typecheck  # tsc --noEmit
 npm run build
 ```
 
-## Deploy to Vercel
-1. Push this folder to a GitHub repo.
-2. vercel.com → Add New Project → import the repo (framework auto-detected as Next.js).
-3. Click Deploy. No environment variables needed.
-(Or: `npx vercel` from this folder.)
-
 ## Reviewer shortcuts
 - **Load Sample Active Routine (Day 18)** toggle in the top bar: 6-day streak, Week 3 shedding alert, low Biotin supply (3 days), and a derma-roller night with Minoxidil paused. Toggle off to reset.
 - **Simulate next day** on the Today screen to test streaks and supply countdowns.
