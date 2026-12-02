@@ -1,4 +1,4 @@
-# Steady — a Man Matters routine companion (Mosaic Fellowship Part 2)
+# Steady — a Man Matters routine companion 
 
 Next.js 14 (App Router) · React 18 · TypeScript (strict) · Tailwind CSS · Framer Motion · Lucide.
 No login, no personal data, no external images. All state lives in `localStorage` (key `steady.routine.v1`).
